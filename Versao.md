@@ -6,6 +6,7 @@
   * *Versão mínima vigente.*
   * Correção da seleção de arquivos e pastas para impressão da DANFE da NF-e.
   * Alteração do layout de impressão da DANFE da NF-e.
+  * Correção nos grupos de impostos (IPI, PIS, COFINS, ICMS, CSOSN) nos produtos para NFC-e Mato Grosso.
   
 ### 15.11.19
   * Data 19/11/2015
