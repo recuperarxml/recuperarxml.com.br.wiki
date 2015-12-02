@@ -1,3 +1,5 @@
+### Liberações da Internet para uso do software
+
 Todas as consultas realizadas pelo sistema necessitam de acesso aos endereços e portas de internet abaixo que devem estar liberados na sua aplicação e firewall.
 
   * 177.185.194.20 Porta TCP 3306
