@@ -10,7 +10,7 @@ A paralisação da captura dos XMLs pode ocorrer em decorrência da alteração 
 
 Com isso, o RecuperarXML se exime da responsabilidade em manter a compatibilidade com as novas alterações do sites, porém é de extremo interesse nosso o aperfeiçoamento e manutenção do software RecuperarXML durante as 24 horas de todos os dias do ano.
 
-Parte do software RecuperarXML são atribuições de empresas e projetos [open source](http://pt.wikipedia.org/wiki/Software_livre) que contribuíram com código-fonte e são devidamente qualificadas [neste endereço](https://github.com/recuperarxml/recuperarxml.github.io/wiki/Atribui%C3%A7%C3%A3o-de-c%C3%B3digo).
+Parte do software RecuperarXML são atribuições de empresas e projetos [open source](http://pt.wikipedia.org/wiki/Software_livre) que contribuíram com código-fonte e são devidamente qualificadas [neste endereço](https://github.com/recuperarxml/recuperarxml.com.br/wiki/Terceiros).
 
   * Site: http://www.recuperarxml.com.br
   * E-mail: recuperarxml@gmail.com
