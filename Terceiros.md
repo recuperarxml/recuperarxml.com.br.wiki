@@ -12,7 +12,7 @@ Software:
 Instalador:
   * [NSIS](http://nsis.sourceforge.net) - Nullsoft Install System. [Descrição da licença](http://nsis.sourceforge.net/Docs/AppendixI.html#license). 
   * [nsProcess NSIS plugin](http://nsis.sourceforge.net/NsProcess_plugin)
-  * ]Inetc NSIS plugin](http://nsis.sourceforge.net/Inetc_plug-in)
+  * [Inetc NSIS plugin](http://nsis.sourceforge.net/Inetc_plug-in)
 
 Site:
   * [jQuery](http://www.jquery.org). Licença http://www.jquery.org/license
