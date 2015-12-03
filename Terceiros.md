@@ -6,8 +6,8 @@ Software:
   * [Projeto ACBr](http://www.projetoacbr) - Automação Comercial Brasil. Licença LGPL.
   * [Fortes Report](https://github.com/fortesinformatica/fortesreport-ce). Licença LGPL.
   * [Rave Report para ACBr](https://github.com/leogregianin/ACBrNFe.DANFE.Rave). Licença LGPL.
-		* [Jedi VCL](https://github.com/project-jedi). Licença Mozilla.
-		* [CnPack VCL](http://www.cnpack.org). CnPack License.
+  * [Jedi VCL](https://github.com/project-jedi). Licença Mozilla.
+  * [CnPack VCL](http://www.cnpack.org). CnPack License.
 
 Instalador:
   * [NSIS](http://nsis.sourceforge.net) - Nullsoft Install System. [Descrição da licença](http://nsis.sourceforge.net/Docs/AppendixI.html#license). 
