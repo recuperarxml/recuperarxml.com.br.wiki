@@ -1,9 +1,13 @@
 ###Versões do sistema
 
-### 15.12.02
-  * Data 02/12/2015
+### 15.12.28
+  * Data 28/12/2015
   * *Última versão liberada.*
   * *Versão mínima vigente.*
+  * Correção na baixa de produtos para NFC-e Mato Grosso.
+
+### 15.12.02
+  * Data 02/12/2015
   * Correção da seleção de arquivos e pastas para impressão da DANFE da NF-e.
   * Alteração do layout de impressão da DANFE da NF-e.
   * Correção nos grupos de impostos (IPI, PIS, COFINS, ICMS, CSOSN) nos produtos para NFC-e Mato Grosso.
