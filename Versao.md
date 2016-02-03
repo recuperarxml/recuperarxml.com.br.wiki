@@ -1,9 +1,13 @@
 ###Versões do sistema
 
-### 15.12.28
-  * Data 28/12/2015
+### 16.02.02
+  * Data 02/02/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
+  * Correções na recuperação do XML da NFC-e Paraná.
+
+### 15.12.28
+  * Data 28/12/2015
   * Correção na baixa de produtos para NFC-e Mato Grosso.
 
 ### 15.12.02
