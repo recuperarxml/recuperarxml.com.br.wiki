@@ -3,11 +3,11 @@
 ### 16.02.16
   * Data 16/02/2016
   * *Última versão liberada.*
+  * *Versão mínima vigente.*
   * Atualização nos bastidores para melhor performance.
 
 ### 16.02.02
   * Data 02/02/2016
-  * *Versão mínima vigente.*
   * Correções na recuperação do XML da NFC-e Paraná.
 
 ### 15.12.28
