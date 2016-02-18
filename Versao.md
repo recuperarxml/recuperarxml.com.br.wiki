@@ -1,9 +1,14 @@
 ###Versões do sistema
 
-### 16.02.16
-  * Data 16/02/2016
+### 16.02.18
+  * Data 18/02/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
+  * Atualização nos bastidores para melhor performance.
+  * Retirada do sistema a baixa da NFC-e do Paraná sem captcha. Novos planos somente sob pedido pelo e-mail recuperarxml@gmail.com.
+
+### 16.02.16
+  * Data 16/02/2016
   * Atualização nos bastidores para melhor performance.
 
 ### 16.02.02
