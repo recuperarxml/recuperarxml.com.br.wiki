@@ -1,9 +1,13 @@
 ###Versões do sistema
 
-### 16.02.18
-  * Data 18/02/2016
+### 16.03.15
+  * Data 15/03/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
+  * Correção do número do protocolo para NFC-e Mato Grosso.
+
+### 16.02.18
+  * Data 18/02/2016
   * Atualização nos bastidores para melhor performance.
   * Retirada do sistema a baixa da NFC-e do Paraná sem captcha. Novos planos somente sob pedido pelo e-mail recuperarxml@gmail.com.
 
