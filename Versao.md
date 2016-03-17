@@ -1,9 +1,13 @@
 ###Versões do sistema
 
-### 16.03.15
-  * Data 15/03/2016
+### 16.03.16
+  * Data 16/03/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
+  * Correção do grupo de informações do ICMS para NFC-e da SEFAZ-RS.
+
+### 16.03.15
+  * Data 15/03/2016
   * Correção do número do protocolo para NFC-e Mato Grosso.
 
 ### 16.02.18
