@@ -1,9 +1,13 @@
 ###Versões do sistema
 
-### 16.03.16
+### 16.03.17
   * Data 16/03/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
+  * Atualização nos bastidores para melhor performance.
+
+### 16.03.16
+  * Data 16/03/2016
   * Correção do grupo de informações do ICMS para NFC-e da SEFAZ-RS.
 
 ### 16.03.15
