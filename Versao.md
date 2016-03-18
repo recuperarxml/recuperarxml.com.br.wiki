@@ -1,7 +1,7 @@
 ###Versões do sistema
 
 ### 16.03.17
-  * Data 16/03/2016
+  * Data 17/03/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
   * Atualização nos bastidores para melhor performance.
