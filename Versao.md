@@ -1,6 +1,6 @@
 ###Versões do sistema
 
-### 16.04.08
+### 16.04.10
   * Data 08/04/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
