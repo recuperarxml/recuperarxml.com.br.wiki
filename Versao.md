@@ -1,9 +1,14 @@
 ###Versões do sistema
 
-### 16.03.17
-  * Data 17/03/2016
+### 16.04.08
+  * Data 08/04/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
+  * Correção do protocolo da NF-e.
+  * Atualização nos bastidores para melhor performance.
+
+### 16.03.17
+  * Data 17/03/2016
   * Atualização nos bastidores para melhor performance.
 
 ### 16.03.16
