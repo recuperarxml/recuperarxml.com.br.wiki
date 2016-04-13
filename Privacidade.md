@@ -1,1 +1,0 @@
-### Política de privacidade
