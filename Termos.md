@@ -17,3 +17,4 @@ Parte do software RecuperarXML são atribuições de empresas e projetos [open s
   * Facebook: http://facebook.com/recuperarxml
   * Twitter: http://twitter.com/recuperarxml
   * GitHub: http://github.com/recuperarxml
+  * Linkedin: http://linkedin.com/company/recuperarxml
