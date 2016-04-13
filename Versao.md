@@ -1,9 +1,13 @@
 ###Versões do sistema
 
-### 16.04.10
-  * Data 08/04/2016
+### 16.04.12
+  * Data 12/04/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
+  * Correção nos grupos de impostos de PIS e COFINS nos produtos para NFC-e RS.
+
+### 16.04.10
+  * Data 08/04/2016
   * Correção do protocolo da NF-e.
   * Atualização nos bastidores para melhor performance.
 
