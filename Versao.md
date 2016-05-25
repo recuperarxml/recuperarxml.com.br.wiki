@@ -1,9 +1,15 @@
 ###Versões do sistema
 
-### 16.05.14
-  * Data 14/05/2016
+### 16.05.25
+  * Data 25/05/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
+  * Correção da geração da tag CSOSN para o Estado do Paraná.
+  * Alteração do layout interno do sistema conforme tema do sistema operacional.
+  * Melhoria na validação da conexão com a internet e da comunicação com as Secretarias da Fazenda.
+
+### 16.05.14
+  * Data 14/05/2016
   * Atualização nos bastidores para melhor performance.
 
 ### 16.04.12
