@@ -1,9 +1,13 @@
 ###Versões do sistema
 
-### 16.05.25
-  * Data 25/05/2016
+### 16.05.27
+  * Data 27/05/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
+  * Correção da geração da tag ICMS e suas variações para o Estado do Paraná.
+
+### 16.05.25
+  * Data 25/05/2016
   * Correção da geração da tag CSOSN para o Estado do Paraná.
   * Alteração do layout interno do sistema conforme tema do sistema operacional.
   * Melhoria na validação da conexão com a internet e da comunicação com as Secretarias da Fazenda.
