@@ -1,5 +1,9 @@
 ###Versões do sistema
 
+### Próxima versão
+  * Geração em lote dos arquivos PDF da NFC-e. Selecione uma pasta com XMLs da NFC-e e é gerado o PDF de todos elas.
+  * Identificação dos XMLs cancelados da NFC-e do Paraná.
+
 ### 16.05.27
   * Data 27/05/2016
   * *Última versão liberada.*
