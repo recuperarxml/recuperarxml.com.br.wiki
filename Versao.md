@@ -3,6 +3,8 @@
 ### Próxima versão
   * Geração em lote dos arquivos PDF da NFC-e. Selecione uma pasta com XMLs da NFC-e e é gerado o PDF de todos elas.
   * Identificação dos XMLs cancelados da NFC-e do Paraná.
+  * Inclusão da tag "QR-Code" nos XML que contenham a informação para NFC-e Paraná.
+  * Inclusão do link desta página de histórico de versões na aba "Sobre" do sistema.
 
 ### 16.05.27
   * Data 27/05/2016
