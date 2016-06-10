@@ -1,6 +1,9 @@
 ###Versões do sistema
 
-### Próxima versão
+### 16.06.10
+  * Data 10/06/2016
+  * *Última versão liberada.*
+  * *Versão mínima vigente.*
   * Geração em lote dos arquivos PDF da NFC-e. Selecione uma pasta com XMLs da NFC-e e é gerado o PDF de todos elas.
   * Identificação dos XMLs cancelados da NFC-e do Paraná.
   * Inclusão da tag "QR-Code" nos XML que contenham a informação para NFC-e Paraná.
@@ -8,8 +11,6 @@
 
 ### 16.05.27
   * Data 27/05/2016
-  * *Última versão liberada.*
-  * *Versão mínima vigente.*
   * Correção da geração da tag ICMS e suas variações para o Estado do Paraná.
 
 ### 16.05.25
