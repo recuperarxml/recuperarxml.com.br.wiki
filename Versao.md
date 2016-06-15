@@ -3,6 +3,7 @@
 ### Próxima versão
   * Correção da geração da tag "Protocolo" da NFC-e do Paraná.
   * Correção da identificação das chaves de acesso válidos mas não existentes da NFC-e do Mato Grosso.
+  * Correção do grupo de informações do ICMS para NFC-e do Paraná.
 
 ### 16.06.10
   * Data 10/06/2016
