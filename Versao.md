@@ -1,14 +1,19 @@
 ###Versões do sistema
 
-### Próxima versão
+### Próximas implementações e correções
+  * Geração completa da tag "Signature" com informações do certificado digital.
+  * Criação da rotina de validação do XML da NFC-e e NF-e.
+
+### 16.06.16
+  * Data 16/06/2016
+  * *Última versão liberada.*
+  * *Versão mínima vigente.*
   * Correção da geração da tag "Protocolo" da NFC-e do Paraná.
-  * Correção da identificação das chaves de acesso válidos mas não existentes da NFC-e do Mato Grosso.
   * Correção do grupo de informações do ICMS para NFC-e do Paraná.
+  * Geração parcial da tag "Signature" com informações do certificado digital.
 
 ### 16.06.10
   * Data 10/06/2016
-  * *Última versão liberada.*
-  * *Versão mínima vigente.*
   * Geração em lote dos arquivos PDF da NFC-e. Selecione uma pasta com XMLs da NFC-e e é gerado o PDF de todos elas.
   * Identificação dos XMLs cancelados da NFC-e do Paraná.
   * Inclusão da tag "QR-Code" nos XML que contenham a informação para NFC-e Paraná.
