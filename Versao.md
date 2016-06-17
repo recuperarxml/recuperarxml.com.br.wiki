@@ -1,13 +1,18 @@
 ###Versões do sistema
 
-### Próximas implementações e correções
-  * Geração completa da tag "Signature" com informações do certificado digital.
-  * Criação da rotina de validação do XML da NFC-e e NF-e.
+### Próximas versões
+  * Criação da rotina de validação do XML da NFC-e e NF-e. [Validação da SEFAZ-RS](https://www.sefaz.rs.gov.br/NFE/NFE-VAL.aspx)
+
+### 16.06.17
+  * Data 17/06/2016
+  * *Última versão liberada.*
+  * *Versão mínima vigente.*
+  * Geração completa da tag "Signature" com informações do certificado digital do software.
+  * Atualização do Instalador. Necessário executá-lo novamente.
+  * Correção da tag "QR-Code" nos XML que contenham a informação para NFC-e Paraná.
 
 ### 16.06.16
   * Data 16/06/2016
-  * *Última versão liberada.*
-  * *Versão mínima vigente.*
   * Correção da geração da tag "Protocolo" da NFC-e do Paraná.
   * Correção do grupo de informações do ICMS para NFC-e do Paraná.
   * Geração parcial da tag "Signature" com informações do certificado digital.
