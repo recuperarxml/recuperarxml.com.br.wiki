@@ -3,10 +3,18 @@
 ### Próximas versões
   * Criação da rotina de validação do XML da NFC-e e NF-e. [Validação da SEFAZ-RS](https://www.sefaz.rs.gov.br/NFE/NFE-VAL.aspx)
 
-### 16.06.17
-  * Data 17/06/2016
+### 16.06.20
+  * Data 20/06/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
+  * Correção das informações do grupo de tags do PIS e COFINS da NFC-e Paraná.
+  * Correção da tag CEST para todas as UF's da NFC-e e NF-e.
+  * Correção da tag NCM para todas as UF's da NFC-e e NF-e.
+  * Correção das informações do grupo de tags do IPI para NF-e.
+  * Validação completa de todos os XML's pelo site da [SEFAZ-RS](https://www.sefaz.rs.gov.br/NFE/NFE-VAL.aspx)
+
+### 16.06.17
+  * Data 17/06/2016
   * Geração completa da tag "Signature" com informações do certificado digital do software.
   * Atualização do Instalador. Necessário executá-lo novamente.
   * Correção da tag "QR-Code" nos XML que contenham a informação para NFC-e Paraná.
