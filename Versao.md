@@ -1,9 +1,13 @@
 ###Versões do sistema
 
-### 16.07.13
-  * Data 13/07/2016
+### 16.07.25
+  * Data 25/07/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
+  * Correções internas.
+
+### 16.07.13
+  * Data 13/07/2016
   * Correções internas.
   * Correção da gravação dos XMLs da NF-e e NFC-e separadas por data de emissão e CNPJ.
   * Criada opção para gravar os XMLs da NF-e e NFC-e em pastas separadas.
