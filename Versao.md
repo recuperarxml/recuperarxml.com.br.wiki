@@ -1,9 +1,13 @@
 ###Versões do sistema
 
-### 16.07.25
-  * Data 25/07/2016
+### 16.10.08
+  * Data 08/10/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
+  * Correções internas.
+
+### 16.07.25
+  * Data 25/07/2016
   * Correções internas.
 
 ### 16.07.13
