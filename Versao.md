@@ -1,9 +1,17 @@
 ###Versões do sistema
 
-### 16.10.22
-  * Data 22/10/2016
+### 16.11.11
+  * Data 11/11/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
+  * Correções no download do XML para SEFAZ-MT.
+
+### 16.11.09
+  * Data 09/11/2016
+  * Correções no download do XML para SEFAZ-PR.
+
+### 16.10.22
+  * Data 22/10/2016
   * Correções internas.
 
 ### 16.10.08
