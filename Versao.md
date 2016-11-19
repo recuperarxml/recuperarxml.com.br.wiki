@@ -1,14 +1,18 @@
 ###Versões do sistema
 
-### 16.11.11
-  * Data 11/11/2016
+### 16.11.19
+  * Data 19/11/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
-  * Correções no download do XML para SEFAZ-MT.
+  * Correções na validação do XML baixado para NFC-e PR.
+
+### 16.11.11
+  * Data 11/11/2016
+  * Correções no download do XML para NFC-e MT.
 
 ### 16.11.09
   * Data 09/11/2016
-  * Correções no download do XML para SEFAZ-PR.
+  * Correções no download do XML para NFC-e PR.
 
 ### 16.10.22
   * Data 22/10/2016
