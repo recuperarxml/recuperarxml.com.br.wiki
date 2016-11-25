@@ -1,9 +1,13 @@
 ###Versões do sistema
 
-### 16.11.19
-  * Data 19/11/2016
+### 16.11.25
+  * Data 25/11/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
+  * Correções na importação do XML da NFC-e de todas as UF's.
+
+### 16.11.19
+  * Data 19/11/2016
   * Correções na validação do XML baixado para NFC-e PR.
 
 ### 16.11.11
