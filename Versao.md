@@ -1,9 +1,15 @@
 ###Versões do sistema
 
-### 16.11.25
-  * Data 25/11/2016
+### 16.12.26
+  * Data 26/11/2016
   * *Última versão liberada.*
   * *Versão mínima vigente.*
+  * Correções internas para melhor performance.
+  * Correção na formatação da descrição dos produtos para NFC-e MT.
+  * Correção no número sequencial dos itens da NF-e.
+
+### 16.11.25
+  * Data 25/11/2016
   * Correções na importação do XML da NFC-e de todas as UF's.
 
 ### 16.11.19
