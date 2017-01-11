@@ -1,9 +1,15 @@
 ###Versões do sistema
 
+### próxima versão
+  * Inclusão do grupo de informações de combustível para NFC-e de todas as UFs.
+
+### 17.01.12
+  * Data 12/01/2017
+  * *Última versão liberada.*
+  * Inclusão do grupo de informações de combustível para NF-e e NFC-e PR.
+
 ### 16.12.26
   * Data 26/11/2016
-  * *Última versão liberada.*
-  * *Versão mínima vigente.*
   * Correções internas para melhor performance.
   * Correção na formatação da descrição dos produtos para NFC-e MT.
   * Correção no número sequencial dos itens da NF-e.
