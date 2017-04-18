@@ -1,4 +1,4 @@
-### Wiki [recuperarxml.com.br](http://www.recuperarxml.com.br)
+### Wiki [recuperarxml.com.br](https://www.recuperarxml.com.br)
 
 ## Lista de páginas:
 * [Versões do sistema](https://github.com/RecuperarXML/recuperarxml.com.br/wiki/Versao)
