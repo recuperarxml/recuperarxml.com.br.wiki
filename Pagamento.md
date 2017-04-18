@@ -1,6 +1,6 @@
 ### Informações sobre pagamentos
 
-Na seção "Planos e Preços" do site [http://www.recuperarxml.com.br](http://www.recuperarxml.com.br) é demonstrado os planos disponíveis para utilização do RecuperarXML, clique sobre a imagem do Pag Seguro para a compra do plano desejado.
+Na seção "Planos e Preços" do site [https://www.recuperarxml.com.br](https://www.recuperarxml.com.br) é demonstrado os planos disponíveis para utilização do RecuperarXML, clique sobre a imagem do Pag Seguro para a compra do plano desejado.
 
 ### Após o pagamento
 
