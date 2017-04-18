@@ -12,7 +12,7 @@ Com isso, o RecuperarXML se exime da responsabilidade em manter a compatibilidad
 
 Parte do software RecuperarXML são atribuições de empresas e projetos [open source](http://pt.wikipedia.org/wiki/Software_livre) que contribuíram com código-fonte e são devidamente qualificadas [neste endereço](https://github.com/recuperarxml/recuperarxml.com.br/wiki/Terceiros).
 
-  * Site: http://www.recuperarxml.com.br
+  * Site: https://www.recuperarxml.com.br
   * E-mail: recuperarxml@gmail.com
   * Facebook: http://facebook.com/recuperarxml
   * Twitter: http://twitter.com/recuperarxml
