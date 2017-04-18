@@ -208,7 +208,7 @@
 
 ### 15.08.28
   * Data 28/08/2015
-  * Alteração dos links para o novo site: http://www.recuperarxml.com.br
+  * Alteração dos links para o novo site: https://www.recuperarxml.com.br
   * Correções e melhorias de performance.
   * Correções na importação da NFCe da SEFAZ Virtual do RS para visualizar a imagem quando o site solicitar.
 
