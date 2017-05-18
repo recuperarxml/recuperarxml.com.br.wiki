@@ -1,7 +1,10 @@
 ### Versões do sistema
 
-### 17.04.12
+### 17.05.18
   * *Última versão liberada.*
+  * Correções na baixa do XML da NFC-e PR.
+
+### 17.04.12
   * Correções internas para melhor performance.
 
 ### 17.01.12
