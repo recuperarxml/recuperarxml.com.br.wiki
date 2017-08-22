@@ -1,13 +1,20 @@
 ### Versões do sistema
 
 ### 17.06.03
+  * Data 21/08/2017
   * *Última versão liberada.*
+  * Alteração das URLs de HTTP para HTTPS.
+
+### 17.06.03
+  * Data 03/06/2017
   * Correções internas para melhor performance.
 
 ### 17.05.18
+  * Data 18/05/2017
   * Correções na baixa do XML da NFC-e PR.
 
 ### 17.04.12
+  * Data 12/04/2017
   * Correções internas para melhor performance.
 
 ### 17.01.12
