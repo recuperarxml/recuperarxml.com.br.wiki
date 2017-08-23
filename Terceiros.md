@@ -4,6 +4,7 @@ Parte do software RecuperarXML são atribuições de empresas ou projetos [open 
 
 ### Software:
   * [Delphi Starter](https://www.embarcadero.com/br/products/delphi/starter/promotional-download) - Embarcadero Technologies, Inc.
+  * [ZeosLib](https://sourceforge.net/projects/zeoslib) - Licença LGPL.
   * [Projeto ACBr](http://www.projetoacbr.com.br) - Automação Comercial Brasil. Licença LGPL.
   * [Fortes Report](https://github.com/fortesinformatica/fortesreport-ce) - Licença LGPL.
 
