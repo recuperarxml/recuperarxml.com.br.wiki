@@ -1,11 +1,11 @@
 ## Atribuição de código-fonte a terceiros
 
-Parte do software RecuperarXML são atribuições de empresas e projetos [open source](http://pt.wikipedia.org/wiki/Software_livre) que contribuíram com código-fonte, tais como:
+Parte do software RecuperarXML são atribuições de empresas ou projetos [open source](http://pt.wikipedia.org/wiki/Software_livre) que contribuíram com código-fonte, tais como:
 
 ### Software:
-  * [Lazarus IDE](http://www.lazarus-ide.org) - Free Pascal RAD IDE. Licença GPL / LGPL.
+  * [Delphi Starter](https://www.embarcadero.com/br/products/delphi/starter/promotional-download) - Embarcadero Technologies, Inc.
   * [Projeto ACBr](http://www.projetoacbr.com.br) - Automação Comercial Brasil. Licença LGPL.
-  * [Fortes Report](https://github.com/fortesinformatica/fortesreport-ce). Licença LGPL.
+  * [Fortes Report](https://github.com/fortesinformatica/fortesreport-ce) - Licença LGPL.
 
 ### Instalador:
   * [NSIS](http://nsis.sourceforge.net) - Nullsoft Install System. [Descrição da licença](http://nsis.sourceforge.net/Docs/AppendixI.html#license). 
