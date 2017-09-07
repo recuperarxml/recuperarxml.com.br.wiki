@@ -1,6 +1,11 @@
 ### Versões do sistema
 
 ### 17.06.03
+  * Data 05/09/2017
+  * Desativação dos serviços da baixa da NFC-e para as UFs: AC, AL, AP, BA, DF, ES, GO, MA, PA, PB, PE, PI, PR, RS, RO, RJ, RR, RN, SE, TO.
+  * Funcionamento atual para NFC-e do Mato Grosso e NF-e nacional.
+
+### 17.06.03
   * Data 21/08/2017
   * *Última versão liberada.*
   * Alteração das URLs de HTTP para HTTPS.
